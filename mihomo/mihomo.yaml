@@ -23,7 +23,7 @@ proxies:
 # 管理界面排序
 proxy-groups:
   - {name: 🚀 节点选择, type: select, include-all: true, proxies: [😎 自建节点组, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组]} 
-  - {name: 🎥 GoogleUI, type: select, include-all: true, proxies: [🇺🇸 美国节点组, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组, 🚀 节点选择]}
+  - {name: 🎥 GoogleUI, type: select, include-all: true, proxies: [🇺🇸 美国节点组, 🇭🇰 香港节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组, 🚀 节点选择]}
   - {name: 🎥 YouTube, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组]}
   - {name: 🎥 TVB, type: select, include-all: true, filter: "(?i)港|HK|hk|Hong Kong|HongKong|hongkong|深港", proxies: [🇭🇰 香港节点组, 🚀 节点选择]}
   - {name: 🎥 NETFLIX, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组]}
