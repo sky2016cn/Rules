@@ -35,6 +35,7 @@ proxy-groups:
   - {name: 🚀 GitHub, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组]}
   - {name: 💰 币安交易, type: select, include-all: true, proxies: [🇼🇸 台湾节点组, 🇸🇬 新加坡节点组, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🚀 节点选择]}
   - {name: 📲 Telegram, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组]}
+  - {name: 📲 Twitter, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组]}
   - {name: 🤖 AI服务, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组]} 
   - {name: Ⓜ️ 微软Bing, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组, 🎯 全球直连]} 
   - {name: 🐬 OneDrive, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组, 🎯 全球直连]} 
@@ -72,7 +73,8 @@ rules:
   - RULE-SET,Hulu_domain,🎥 USA
   - RULE-SET,HBO_domain,🎥 USA
   - RULE-SET,Banned_domain,⚠️ Banned
-  - RULE-SET,telegram_domain,📲 Telegram 
+  - RULE-SET,telegram_domain,📲 Telegram
+  - RULE-SET,Twitter_domain,📲 Twitter  
   - RULE-SET,ai,🤖 AI服务 
   - RULE-SET,github_domain,🚀 GitHub 
   - RULE-SET,Binance_domain,💰 币安交易
@@ -89,6 +91,7 @@ rules:
   - RULE-SET,apple_ip,🎯 全球直连,no-resolve
   - RULE-SET,netflix_ip,🎥 NETFLIX,no-resolve
   - RULE-SET,telegram_ip,📲 Telegram,no-resolve
+  - RULE-SET,Twitter_ip,📲 Twitter,no-resolve
 # 兜底策略  
   - RULE-SET,cn_domain,🎯 全球直连
   - RULE-SET,cn_ip,🎯 全球直连
@@ -124,6 +127,7 @@ rule-providers:
   HBO_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hbo.mrs"}
   Banned_domain: { <<: *domain, url: "https://raw.githubusercontent.com/sky2016cn/Rules/main/rules/Banned.mrs"}
   telegram_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs"}
+  Twitter_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitter.mrs"}
   ai: {  <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.mrs" }
   github_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs"}
   Binance_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/binance.mrs"}
@@ -139,6 +143,7 @@ rule-providers:
   cn_ip: { <<: *ip, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs"}
   google_ip: { <<: *ip, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.mrs"}
   telegram_ip: { <<: *ip, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.mrs"}
+  Twitter_ip: { <<: *ip, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/twitter.mrs"}
   netflix_ip: { <<: *ip, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.mrs"}
   apple_ip: {<<: *ip, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo-lite/geoip/apple.mrs"}
   BT_ip: { <<: *ip, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/bt.mrs"}
