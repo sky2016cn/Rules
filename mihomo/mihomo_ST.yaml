@@ -69,7 +69,6 @@ rules:
   - RULE-SET,AppleTV_domain,🎥 流媒体
   - RULE-SET,Apple_cn,🎯 全球直连
   - RULE-SET,USA_domain,🎥 USA
-  - RULE-SET,Spotify@ads_domain,REJECT
   - RULE-SET,Spotify_domain,🎵 Spotify
   - RULE-SET,tiktok_domain,🎵 TikTok
   - RULE-SET,PrimeVideo_domain,🎥 流媒体
@@ -124,7 +123,6 @@ rule-providers:
   AppleTV_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-tvplus.mrs"}
   Apple_cn: { <<: *domain, url: "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geosite/apple@cn.mrs"} 
   USA_domain: { <<: *domain, url: "https://raw.githubusercontent.com/sky2016cn/Rules/main/rules/USA.mrs"}
-  Spotify@ads_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify@ads.mrs"}
   Spotify_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.mrs"}
   tiktok_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.mrs"}
   PrimeVideo_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/primevideo.mrs"}
