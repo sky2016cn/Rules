@@ -27,6 +27,7 @@ proxy-groups:
   - {name: 🎥 YouTube, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组]}
   - {name: 🎥 TVB, type: select, include-all: true, filter: "(?i)港|HK|hk|Hong Kong|HongKong|hongkong|深港", proxies: [🇭🇰 香港节点组, 🚀 节点选择]}
   - {name: 🎥 NETFLIX, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组]}
+  - {name: 🎥 AppleTV, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组]}
   - {name: 🎥 USA, type: select, include-all: true, filter: "(?i)美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States|UnitedStates", proxies: [🇺🇸 美国节点组, 🚀 节点选择]}
   - {name: 🎵 Spotify, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组]}
   - {name: 🎵 TikTok, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组]}
@@ -67,7 +68,7 @@ rules:
   - RULE-SET,TVB_domain,🎥 TVB
   - RULE-SET,netflix_domain,🎥 NETFLIX
   - RULE-SET,disney_domain,🎥 流媒体
-  - RULE-SET,AppleTV_domain,🎥 流媒体
+  - RULE-SET,AppleTV_domain,🎥 AppleTV
   - RULE-SET,Apple_cn,🎯 全球直连
   - RULE-SET,USA_domain,🎥 USA
   - RULE-SET,Spotify_domain,🎵 Spotify
