@@ -1,5 +1,5 @@
-# 内容：GoogleUI,如果 Google TV 聚合失效，删除第一条，启用第二条规则
+# 内容：GoogleUI，如果 Google TV 聚合失效，请把该规则集前移到最上方，或保留最底下原位置，删除前2条，启用第3条规则
 DOMAIN,android.googleapis.com
-#DOMAIN,androidtvlauncherxfe-pa.googleapis.com
+DOMAIN,androidtvlauncherxfe-pa.googleapis.com
 #DOMAIN-SUFFIX,googleapis.com
 
