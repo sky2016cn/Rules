@@ -1,6 +1,5 @@
 # 内容：GoogleUI
-DOMAIN,play.googleapis.com
-#DOMAIN,speechs3proto2-pa.googleapis.com
+DOMAIN,speechs3proto2-pa.googleapis.com
 #DOMAIN,www.googleapis.com
 #DOMAIN-SUFFIX,googleapis.com
 
