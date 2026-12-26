@@ -62,7 +62,7 @@ proxy-groups:
 
 # 此规则部分没有做防泄露处理，因为弊严重大于利！
 # 规则匹配，从上而下匹配，排序很重要，直接影响 GoogleTV 能否正常播放tubi、AppleTV
-# 必须将“🎥 GoogleUI”规则置于“🎥 YouTube”规则下方，否则三个 YouTube 域名“youtube.googleapis.com、youtubeembeddedplayer.googleapis.com、youtubei.googleapis.com”将被分流到 “🎥 GoogleUI” 策略组
+# 必须将“🎥 GoogleUI”规则置于“🎥 YouTube”和“🤖 AI服务”规则下方，否则 Gemini 和三个 YouTube 域名“youtube.googleapis.com、youtubeembeddedplayer.googleapis.com、youtubei.googleapis.com”将被分流到 “🎥 GoogleUI” 策略组
 rules:
   - RULE-SET,private_ip,🎯 全球直连,no-resolve
   - RULE-SET,ICBC_domain,🎯 全球直连
