@@ -23,7 +23,6 @@ proxies:
 # 管理界面排序
 proxy-groups:
   - {name: 🚀 节点选择, type: select, include-all: true, proxies: [😎 自建节点组, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组]} 
-  - {name: 🎥 GoogleUI, type: select, include-all: true, proxies: [🇺🇸 美国节点组, 🇭🇰 香港节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组, 🚀 节点选择]}
   - {name: 🎥 YouTube, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组]}
   - {name: 🎥 TVB, type: select, include-all: true, filter: "(?i)港|HK|hk|Hong Kong|HongKong|hongkong|深港", proxies: [🇭🇰 香港节点组, 🚀 节点选择]}
   - {name: 🎥 NETFLIX, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组]}
@@ -42,7 +41,8 @@ proxy-groups:
   - {name: Ⓜ️ 微软Bing, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组, 🎯 全球直连]} 
   - {name: 🐬 OneDrive, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组, 🎯 全球直连]} 
   - {name: Ⓜ️ 微软服务, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组, 🎯 全球直连]} 
-  - {name: 💶 PayPal, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组]} 
+  - {name: 💶 PayPal, type: select, include-all: true, proxies: [🚀 节点选择, 🇭🇰 香港节点组, 🇺🇸 美国节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组]}
+  - {name: 🎥 GoogleUI, type: select, include-all: true, proxies: [🇺🇸 美国节点组, 🇭🇰 香港节点组, 🇸🇬 新加坡节点组, 🇼🇸 台湾节点组, 🚀 节点选择]}  
   - {name: 😎 自建节点组, type: url-test, include-all: true, tolerance: 50, interval: 300, filter: "(?i)P-", proxies: [REJECT]} 
   - {name: 🇭🇰 香港节点组, type: url-test, include-all: true, tolerance: 50, interval: 300, filter: "(?i)港|HK|hk|Hong Kong|HongKong|hongkong|深港", proxies: [REJECT]} 
   - {name: 🇺🇸 美国节点组, type: url-test, include-all: true, tolerance: 50, interval: 300, filter: "(?i)美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States|UnitedStates", proxies: [REJECT]} 
@@ -64,7 +64,6 @@ rules:
   - RULE-SET,MyDirect_domain,🎯 全球直连
   - RULE-SET,MyProxy_domain,🚀 节点选择
   - RULE-SET,youtube_domain,🎥 YouTube
-  - RULE-SET,GoogleUI_domain,🎥 GoogleUI
   - RULE-SET,TVB_domain,🎥 TVB
   - RULE-SET,netflix_domain,🎥 NETFLIX
   - RULE-SET,disney_domain,🎥 流媒体
@@ -86,7 +85,8 @@ rules:
   - RULE-SET,onedrive_domain,🐬 OneDrive
   - RULE-SET,microsoft_cn,🎯 全球直连
   - RULE-SET,microsoft_domain,Ⓜ️ 微软服务
-  - RULE-SET,paypal_domain,💶 PayPal   
+  - RULE-SET,paypal_domain,💶 PayPal
+  - RULE-SET,GoogleUI_domain,🎥 GoogleUI  
   - RULE-SET,google_domain,🚀 节点选择
 # IP类规则
 # mihomo 提供的规则库中 IP类规则集 都不带“no-resolve”，注意：下方"🧲 BT"规则，不要添加",🎯 全球直连"，否则无法选择其他节点
@@ -118,7 +118,6 @@ rule-providers:
   MyDirect_domain: { <<: *domain, url: "https://raw.githubusercontent.com/sky2016cn/Rules/main/rules/Direct.mrs"}
   MyProxy_domain: { <<: *domain, url: "https://raw.githubusercontent.com/sky2016cn/Rules/main/rules/Proxy.mrs"}
   youtube_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs"}
-  GoogleUI_domain: { <<: *domain, url: "https://raw.githubusercontent.com/sky2016cn/Rules/main/rules/GoogleUI.mrs"}
   TVB_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tvb.mrs"}
   netflix_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.mrs"}
   disney_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.mrs"}
@@ -141,6 +140,7 @@ rule-providers:
   microsoft_cn: { <<: *domain, url: "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geosite/microsoft@cn.mrs"}
   microsoft_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.mrs"}
   paypal_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.mrs"}
+  GoogleUI_domain: { <<: *domain, url: "https://raw.githubusercontent.com/sky2016cn/Rules/main/rules/GoogleUI.mrs"}  
   google_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs"}
   cn_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs"}
 
