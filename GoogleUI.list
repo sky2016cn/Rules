@@ -1,6 +1,0 @@
-# 内容：GoogleUI
-# 如果 Google TV 聚合失效，全部注释掉，只添加“DOMAIN-SUFFIX,googleapis.com”做兜底
-DOMAIN,android.googleapis.com
-DOMAIN,androidtvlauncherxfe-pa.googleapis.com
-DOMAIN,securitydomain-pa.googleapis.com
-
